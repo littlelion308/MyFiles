@@ -46,7 +46,7 @@ command! Wq wq
 command! Zprofile n ~/Downloads/Code/MyFiles/.zprofile
 command! Zshrc n ~/Downloads/Code/MyFiles/.zshrc
 command! WC call CountWords()
-command! P !pdflatex %
+command! P !pdflatex "%"
 
 "
 " Mappings
