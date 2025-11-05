@@ -140,7 +140,7 @@ for m in visual viopp; do
 done
 
 
-PATH=$PATH:~/Downloads/Code/MyFiles/.local/bin/
+PATH=$PATH:~/Downloads/Code/MyFiles/.local/bin/:/opt/gradle/gradle-8.5/bin/
 
 #
 #   Startup
