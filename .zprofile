@@ -13,6 +13,8 @@ export FILEMANAGER="vifm"
 export TASKMANAGER="htop"
 export EMAILCLIENT="neomutt"
 export CALENDER="calcurse"
+
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
 # export $ZDOTDIR="$HOME/.config/zsh"
 
 # Cleanup

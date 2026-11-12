@@ -47,6 +47,7 @@ command! Zprofile n ~/Downloads/Code/MyFiles/.zprofile
 command! Zshrc n ~/Downloads/Code/MyFiles/.zshrc
 command! WC call CountWords()
 command! P !pdflatex "%"
+command! M !cd ..&&make
 
 "
 " Mappings
@@ -140,6 +141,7 @@ Plug 'tpope/vim-repeat'
 Plug 'tpope/vim-surround'
 Plug 'vifm/vifm.vim'
 Plug 'vimwiki/vimwiki'
+Plug 'rust-lang/rust.vim'
 
 call plug#end()
 
